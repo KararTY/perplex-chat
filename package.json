@@ -36,6 +36,6 @@
   "dependencies": {
     "@mastondzn/dank-twitch-irc": "^7.2.1",
     "@types/node": "^24.0.13",
-    "uhtml": "^4.7.1"
+    "uhtml": "^5.0.9"
   }
 }
